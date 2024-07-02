@@ -205,7 +205,7 @@
   },
   {
     "title": "Cloudflare lanza su DNS 1.1.1.1 más rápido que Google y OpenDNS",
-    "slug": "cloudflare-dns-1-1-1-1",
+    "slug": "cloudflare",
     "image": "https://i.imgur.com/n7HbtCF.jpg",
     "postDate": 1555090019999,
     "lastUpdate": 1692883728518,
