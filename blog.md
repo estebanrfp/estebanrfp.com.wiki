@@ -1,6 +1,6 @@
 [
   {
-    "title": "que es openia",
+    "title": "que es openai",
     "slug": "agi",
     "image": "https://i.imgur.com/51SG2Cw.jpg",
     "postDate": 1402563679000,
@@ -12,12 +12,12 @@
     "content": "agi content"
   },
   {
-    "title": "que es openia",
-    "slug": "openia",
+    "title": "que es openai",
+    "slug": "openai",
     "image": "https://i.imgur.com/51SG2Cw.jpg",
     "postDate": 1402563679000,
     "lastUpdate": 1692896011433,
-    "tags": ["ia", "gpt"],
+    "tags": ["ia", "gpt", "agi"],
     "published": false,
     "description": "que es openia",
     "authors": ["568ad9e942c2199d3f3253a6"],
@@ -29,7 +29,7 @@
     "image": "https://i.imgur.com/51SG2Cw.jpg",
     "postDate": 1402563679000,
     "lastUpdate": 1692896011433,
-    "tags": ["ia", "gpt"],
+    "tags": ["ia", "gpt", "agi"],
     "published": false,
     "description": "que es gpt",
     "authors": ["568ad9e942c2199d3f3253a6"],
