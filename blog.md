@@ -1,4 +1,3 @@
-
 [
   {
     "title": "Cómo podemos regular el ajuste del brillo de la pantalla táctil oficial de la Raspberry Pi?",
@@ -1190,4 +1189,4 @@
     "published": true,
     "description": "Para los que prefieren desarrollar sin el uso de frameworks como react, aquí una forma de emular algunas características de react.",
     "authors": ["568ad9e942c2199d3f3253a6"],
-    "content": "## Enfoque DOM API\n\nJavaScript en los navegadores tiene una API DOM integrada que nos brinda acceso directo para crear, modificar y eliminar los nodos en una página. Esto se refleja en el enfoque de React, y al usar la API DOM, nos acercamos un paso más a los beneficios de ese enfoque.\n\nEstamos modificando solo los elementos de la página que realmente requieren ser cambiados. Sin embargo, React también realiza un seguimiento de un DOM virtual separado. Al comparar las diferencias entre el DOM virtual y el DOM real, React puede identificar qué partes requieren modificación. \n\nEsos pasos adicionales a veces son útiles, pero no siempre, y manipular el DOM directamente puede ser más eficiente. Podemos crear nuevos nodos DOM utilizando la función _document.createElement_, que devolverá una referencia al nodo creado. Hacer un seguimi
+    "content": "## Enfoque DOM API\n\nJavaScript en los navegadores tiene una API DOM integrada que nos brinda acceso directo para crear, modificar y eliminar los nodos en una página. Esto se refleja en el enfoque de React, y al usar la API DOM, nos acercamos un paso más a los beneficios de ese enfoque.\n\nEstamos modificando solo los elementos de la página que realmente requieren ser cambiados. Sin embargo, React también realiza un seguimiento de un DOM virtual separado. Al comparar las diferencias entre el DOM virtual y el DOM real, React puede identificar qué partes requieren modificación. \n\nEsos pasos adicionales a veces son útiles, pero no siempre, y manipular el DOM directamente puede ser más eficiente. Podemos crear nuevos nodos DOM utilizando la función _document.createElement_, que devolverá una referencia al nodo creado. Hacer un seguim
